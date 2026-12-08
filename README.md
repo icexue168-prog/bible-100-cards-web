@@ -2,10 +2,14 @@
 
 一个单文件、零构建的抽卡图鉴网页测试版。所有内容都打包在 `index.html` 中，双击即可在现代浏览器中运行。
 
+## 在线试玩
+
+**https://icexue168-prog.github.io/bible-100-cards-web/**
+
 ## 打开方式
 
+- 在线：直接访问上面的网址（手机、电脑均可）。
 - 本地：直接双击 `index.html`（Chrome / Edge / Safari / 手机浏览器均可）。
-- 在线：本仓库已开启 GitHub Pages，访问仓库设置中的 Pages 地址即可。
 - 静态托管：把 `index.html` 拖进 Netlify Drop、Vercel 或 Cloudflare Pages 也可直接部署。
 
 ## 测试者工具箱
