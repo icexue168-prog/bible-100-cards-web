@@ -1,0 +1,12 @@
+圣经百分之一 · 网页测试版部署说明
+
+1. 本地直接测试：
+   - 解压后双击 index.html，即可在任意现代浏览器（Chrome / Edge / Safari / 手机浏览器）中运行，无需安装 Node.js 或后端服务。
+
+2. 1 分钟生成公开测试链接（免费静态托管）：
+   - Netlify Drop (https://app.netlify.com/drop)：直接把解压后的文件夹拖进网页，立刻生成 https://xxx.netlify.app 分享链接。
+   - GitHub Pages：新建仓库，上传 index.html，在 Settings -> Pages 中启用 main 分支即可获得公开网址。
+   - Vercel / Cloudflare Pages：直接上传包含 index.html 的文件夹即可部署。
+
+3. 测试者工具箱：
+   - 页面左上角设有「🧪 测试面板」，测试者可一键补充 +1000 圣石、开启「下次必出 UR 炫彩」、解锁全图鉴预览，或点击「一键复制测试反馈报告」将体验结果发回给你。
