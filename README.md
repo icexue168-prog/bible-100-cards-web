@@ -20,8 +20,8 @@
 
 ## 文件说明
 
-- `index.html`：完整应用（HTML/CSS/JS 内联，含 5 张 base64 图片肖像）。
-- `bible_100_cards_web_tear.zip`：可直接分发的原始压缩包。
+- `index.html`：完整应用（HTML/CSS/JS 全部内联，含 5 张 base64 图片肖像），**无任何外部 CDN 或字体依赖**，手机弱网/断网也能直接打开。
+- `bible_100_cards_web_tear.zip`：可直接分发的原始压缩包（已同步为离线版本）。
 - `部署与测试说明.txt`：部署与测试说明原文。
 
-> 依赖 CDN：Tailwind CSS 3.4.17、canvas-confetti 1.9.3、Google Fonts（Inter / Noto Serif SC）。首次打开需联网。
+> 样式与动效库已内联：Tailwind CSS 3.4.17（预编译）、canvas-confetti 1.9.3；字体使用系统字体栈，不再请求 Google Fonts。
